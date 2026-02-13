@@ -1,0 +1,7 @@
+python-telegram-bot==22.6
+SQLAlchemy==2.0.46
+requests==2.31.0
+APScheduler==3.10.4
+python-dotenv==1.0.0
+pytest==7.4.4
+pytest-mock==3.12.0

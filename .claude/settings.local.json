@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api:*)",
+      "Bash(python -c \"import sys, base64; print\\(base64.b64decode\\(sys.stdin.read\\(\\)\\).decode\\(''utf-8''\\)\\)\")",
+      "Bash($env:PYTHONIOENCODING=\"utf-8\")",
+      "Bash(python -c \"import sys, base64; sys.stdout.buffer.write\\(base64.b64decode\\(sys.stdin.read\\(\\)\\)\\)\")",
+      "Bash(python main.py:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c:*)"
+    ]
+  }
+}
